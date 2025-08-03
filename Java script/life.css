@@ -1,0 +1,9 @@
+div{
+    background-color: lightblue;
+    font-size: medium;
+    font-style: oblique;
+    font: optional;
+    height: 100px;
+    width: 100px;
+    border: 1px snow;
+}
